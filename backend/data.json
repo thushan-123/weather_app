@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1762402878197,
+    "first_name": "Thushan",
+    "last_name": "Madusanka",
+    "email": "thushanmadusanka456@gmail.com",
+    "auth0Id": "google-oauth2|114582631234367415628",
+    "createdAt": "2025-11-06T04:21:18.197Z",
+    "updatedAt": "2025-11-06T04:21:18.197Z"
+  },
+  {
+    "id": 1762406228134,
+    "first_name": "",
+    "last_name": "",
+    "email": "careers@fidenz.com",
+    "auth0Id": "auth0|690c2e41c68fab24912c9291",
+    "createdAt": "2025-11-06T05:17:08.134Z",
+    "updatedAt": "2025-11-06T05:17:08.134Z"
+  }
+]
